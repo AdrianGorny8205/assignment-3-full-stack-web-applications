@@ -1,4 +1,6 @@
+import MoviePage from "@/components/MoviePage";
+
 const Home = () => {
-    return "ahhhh";
+    return <MoviePage />;
 };
 export default Home;
