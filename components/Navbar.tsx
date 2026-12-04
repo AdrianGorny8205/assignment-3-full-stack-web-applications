@@ -1,6 +1,6 @@
 const Navbar = () => {
     return (
-        <header className="bg-gray-600 border-b border-slate-50 position-static w-full">
+        <header className="bg-gray-600 border-b border-slate-50 sticky top-0 w-full">
             <div className="max-w-5xl mx-auto px-6 py-4 flex items-center justify-between">
                 <h1 className="text-lg font-bold text-black">Movie list</h1>
             </div>
