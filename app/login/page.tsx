@@ -13,7 +13,6 @@ const LoginPage = () => {
     const handleSubmit = async (e: React.FormEvent) => {
         e.preventDefault();
 
-        // Basic validation
         if (!email.trim() || !password) {
             setErrorMessage("Enter your email and password.");
             return;
@@ -23,7 +22,6 @@ const LoginPage = () => {
             return;
         }
 
-        // Sign in, then go back to the movie list
         const { error } = await supabase.auth.signInWithPassword({ email: email.trim(), password });
         if (error) setErrorMessage(error.message);
         else router.push("/");
